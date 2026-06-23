@@ -1,5 +1,7 @@
 # CD & LP Video Maker v8.4
 
+Test it here:  https://mike-nl-design.github.io/CD-LP-Video-Maker/
+
 A single-file, browser-based tool that turns an MP3 (or several MP3s back-to-back) into an MP4 video with an animated cover-art visualizer — spinning CD/vinyl record, LED spectrum analyzer, analog VU meters, or horizontal LED VU meters — plus optional background, circular logo, and artist/title overlay.
 
 Everything runs client-side in the browser. No server, no upload, no install — just open the HTML file.
